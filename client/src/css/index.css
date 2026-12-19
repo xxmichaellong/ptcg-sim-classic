@@ -1931,18 +1931,27 @@ a:hover {
 .beta-cta-sidebox-card {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 8px;
   margin: 8px 0;
-  padding: 8px 10px;
+  padding: 7px 10px;
   border-radius: 8px;
-  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
-  color: #ffffff !important;
+  border: 1px solid rgba(91, 155, 213, 0.55);
+  background: rgba(91, 155, 213, 0.14);
+  color: #1e4b85 !important;
   text-decoration: none !important;
   font-size: 12.5px;
-  font-weight: 600;
-  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.28);
+  font-weight: 500;
+  transition: background-color 120ms ease, border-color 120ms ease;
 }
 
 .beta-cta-sidebox-card:hover {
-  filter: brightness(1.08);
+  background: rgba(91, 155, 213, 0.24);
+  border-color: rgba(91, 155, 213, 0.85);
+}
+
+.dark-mode-1 .beta-cta-sidebox-card {
+  background: rgba(91, 155, 213, 0.2);
+  border-color: rgba(125, 180, 232, 0.5);
+  color: #dbeafe !important;
 }
